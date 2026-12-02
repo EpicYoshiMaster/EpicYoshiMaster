@@ -1,6 +1,6 @@
-Hi I'm **EpicYoshiMaster** (she/her)!
+Hi I'm Mallory, or online, I go by **EpicYoshiMaster** (she/her)!
 
-I'm a generalist programmer and speedrunner who loves working on anything and everything. 
+I'm a Software Engineer, Speedrunner, and Modder who loves working on anything and everything. 
 
 Recently, my focus has been professional work in TypeScript, Elixir, and Python stacks with an emphasis on Frontend but a fair bit of Backend work as well. I also come from a history of personal projects ranging from work in web development, broadcast graphics, software, and modding.
 
